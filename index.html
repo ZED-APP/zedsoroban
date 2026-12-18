@@ -21,6 +21,8 @@ html{scroll-behavior:smooth}
 body{
   margin:0;
     background:#333533;
+
+  --blur: blur(22px);
   font-family:'Tajawal',sans-serif;
   
 
@@ -45,22 +47,7 @@ a{
   inset:0;
   z-index:-1;
 }
-.circle{
-  position:absolute;
-  width:300px;height:300px;
-  border-radius:50%;
-  filter:blur(90px);
-  opacity:.35;
-  animation:float 25s infinite linear;
-}
-.circle:nth-child(1){background:#00ffd5;top:-80px;left:-80px}
-.circle:nth-child(2){background:#ff7eb3;bottom:-100px;right:-100px}
-.circle:nth-child(3){background:#facc15;top:40%;left:60%}
-@keyframes float{
-  0%{transform:translateY(0)}
-  50%{transform:translateY(-60px)}
-  100%{transform:translateY(0)}
-}
+
 /* ===== NAVBAR ===== */
 nav{
   position:sticky;
